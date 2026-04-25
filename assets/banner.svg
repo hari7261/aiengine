@@ -1,0 +1,24 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">AI Accounting Assistant</title>
+  <desc id="desc">Banner for a FastAPI accounting assistant that records MSME sales, expenses, and purchases from chat messages.</desc>
+  <rect width="1200" height="360" rx="0" fill="#101820"/>
+  <rect x="56" y="56" width="240" height="248" rx="18" fill="#F2F5EA"/>
+  <rect x="88" y="92" width="176" height="24" rx="6" fill="#101820"/>
+  <rect x="88" y="140" width="120" height="16" rx="4" fill="#32746D"/>
+  <rect x="88" y="172" width="152" height="16" rx="4" fill="#32746D"/>
+  <rect x="88" y="204" width="96" height="16" rx="4" fill="#32746D"/>
+  <path d="M104 264h144" stroke="#101820" stroke-width="12" stroke-linecap="round"/>
+  <path d="M328 120c0-20 16-36 36-36h148c20 0 36 16 36 36v64c0 20-16 36-36 36h-68l-52 42v-42h-28c-20 0-36-16-36-36v-64z" fill="#32746D"/>
+  <circle cx="392" cy="152" r="10" fill="#F2F5EA"/>
+  <circle cx="440" cy="152" r="10" fill="#F2F5EA"/>
+  <circle cx="488" cy="152" r="10" fill="#F2F5EA"/>
+  <text x="604" y="137" fill="#F2F5EA" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="50" font-weight="700">AI Accounting Assistant</text>
+  <text x="604" y="190" fill="#DCE4D4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24">FastAPI backend for Indian MSMEs</text>
+  <text x="604" y="238" fill="#DCE4D4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20">Telegram webhook -> Redis queue -> OCR/LLM parser -> PostgreSQL ledger</text>
+  <rect x="604" y="270" width="124" height="34" rx="8" fill="#F2C14E"/>
+  <text x="626" y="293" fill="#101820" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">v0.1.0</text>
+  <rect x="748" y="270" width="152" height="34" rx="8" fill="#E9C46A"/>
+  <text x="772" y="293" fill="#101820" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">PostgreSQL</text>
+  <rect x="920" y="270" width="102" height="34" rx="8" fill="#A7C957"/>
+  <text x="948" y="293" fill="#101820" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">Redis</text>
+</svg>

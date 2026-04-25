@@ -1,0 +1,1 @@
+Sample invoice fixture placeholder. OCR tests use a fake provider so local Tesseract is not required.
